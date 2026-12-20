@@ -1,4 +1,4 @@
-FROM python:3.14.7-alpine
+FROM python:3.14.11-alpine
 
 ARG BUILD_DATE
 ARG APP_VERSION
